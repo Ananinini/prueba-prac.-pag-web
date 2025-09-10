@@ -1,0 +1,215 @@
+body {
+      background-color: #e2b6ee; /* Cambia este código por el color que quieras */
+      color: #333; /* Color del texto */
+      font-family: Arial, sans-serif;
+    }
+
+    @keyframes move {
+    100% {
+        transform: translate3d(0, 0, 1px) rotate(360deg);
+    }
+}
+
+.background {
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    background: #3E1E68;
+    overflow: hidden;
+}
+
+.background span {
+    width: 20vmin;
+    height: 20vmin;
+    border-radius: 20vmin;
+    backface-visibility: hidden;
+    position: absolute;
+    animation: move;
+    animation-duration: 45;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+
+.background span:nth-child(0) {
+    color: #E45A84;
+    top: 5%;
+    left: 74%;
+    animation-duration: 50s;
+    animation-delay: -46s;
+    transform-origin: -1vw -14vh;
+    box-shadow: 40vmin 0 5.371779927763966vmin currentColor;
+}
+.background span:nth-child(1) {
+    color: #583C87;
+    top: 85%;
+    left: 56%;
+    animation-duration: 48s;
+    animation-delay: -30s;
+    transform-origin: -16vw -20vh;
+    box-shadow: 40vmin 0 5.203552251092282vmin currentColor;
+}
+.background span:nth-child(2) {
+    color: #583C87;
+    top: 70%;
+    left: 65%;
+    animation-duration: 15s;
+    animation-delay: -1s;
+    transform-origin: -20vw 12vh;
+    box-shadow: -40vmin 0 5.476230244286308vmin currentColor;
+}
+.background span:nth-child(3) {
+    color: #583C87;
+    top: 68%;
+    left: 74%;
+    animation-duration: 42s;
+    animation-delay: -30s;
+    transform-origin: -19vw 8vh;
+    box-shadow: 40vmin 0 5.2254249501571115vmin currentColor;
+}
+.background span:nth-child(4) {
+    color: #FFACAC;
+    top: 57%;
+    left: 97%;
+    animation-duration: 22s;
+    animation-delay: -17s;
+    transform-origin: 19vw 21vh;
+    box-shadow: 40vmin 0 5.107896349801263vmin currentColor;
+}
+.background span:nth-child(5) {
+    color: #583C87;
+    top: 3%;
+    left: 4%;
+    animation-duration: 13s;
+    animation-delay: -8s;
+    transform-origin: 12vw 14vh;
+    box-shadow: 40vmin 0 5.1780077628333485vmin currentColor;
+}
+.background span:nth-child(6) {
+    color: #583C87;
+    top: 11%;
+    left: 62%;
+    animation-duration: 19s;
+    animation-delay: -16s;
+    transform-origin: 8vw 5vh;
+    box-shadow: -40vmin 0 5.898810772926839vmin currentColor;
+}
+.background span:nth-child(7) {
+    color: #E45A84;
+    top: 37%;
+    left: 97%;
+    animation-duration: 43s;
+    animation-delay: -7s;
+    transform-origin: 9vw -7vh;
+    box-shadow: 40vmin 0 5.486998621760662vmin currentColor;
+}
+.background span:nth-child(8) {
+    color: #E45A84;
+    top: 37%;
+    left: 97%;
+    animation-duration: 7s;
+    animation-delay: -40s;
+    transform-origin: -2vw 13vh;
+    box-shadow: 40vmin 0 5.159502578758415vmin currentColor;
+}
+.background span:nth-child(9) {
+    color: #FFACAC;
+    top: 63%;
+    left: 95%;
+    animation-duration: 24s;
+    animation-delay: -11s;
+    transform-origin: 10vw -8vh;
+    box-shadow: -40vmin 0 5.908558253499024vmin currentColor;
+}
+.background span:nth-child(10) {
+    color: #FFACAC;
+    top: 41%;
+    left: 61%;
+    animation-duration: 31s;
+    animation-delay: -29s;
+    transform-origin: -20vw 10vh;
+    box-shadow: 40vmin 0 5.944128792316361vmin currentColor;
+}
+.background span:nth-child(11) {
+    color: #583C87;
+    top: 13%;
+    left: 21%;
+    animation-duration: 14s;
+    animation-delay: -34s;
+    transform-origin: -12vw -20vh;
+    box-shadow: 40vmin 0 5.89605721183698vmin currentColor;
+}
+.background span:nth-child(12) {
+    color: #E45A84;
+    top: 33%;
+    left: 98%;
+    animation-duration: 41s;
+    animation-delay: -39s;
+    transform-origin: 6vw -22vh;
+    box-shadow: 40vmin 0 5.816755565112439vmin currentColor;
+}
+.background span:nth-child(13) {
+    color: #FFACAC;
+    top: 63%;
+    left: 76%;
+    animation-duration: 15s;
+    animation-delay: -45s;
+    transform-origin: 10vw 15vh;
+    box-shadow: 40vmin 0 5.147167846163796vmin currentColor;
+}
+.background span:nth-child(14) {
+    color: #FFACAC;
+    top: 47%;
+    left: 82%;
+    animation-duration: 14s;
+    animation-delay: -46s;
+    transform-origin: 9vw 17vh;
+    box-shadow: -40vmin 0 5.519127725561096vmin currentColor;
+}
+.background span:nth-child(15) {
+    color: #583C87;
+    top: 69%;
+    left: 33%;
+    animation-duration: 21s;
+    animation-delay: -27s;
+    transform-origin: 3vw 7vh;
+    box-shadow: -40vmin 0 5.544979768779736vmin currentColor;
+}
+.background span:nth-child(16) {
+    color: #FFACAC;
+    top: 37%;
+    left: 88%;
+    animation-duration: 29s;
+    animation-delay: -48s;
+    transform-origin: -12vw 17vh;
+    box-shadow: -40vmin 0 5.117838375592298vmin currentColor;
+}
+.background span:nth-child(17) {
+    color: #E45A84;
+    top: 12%;
+    left: 52%;
+    animation-duration: 39s;
+    animation-delay: -8s;
+    transform-origin: 20vw -20vh;
+    box-shadow: 40vmin 0 5.594186594798243vmin currentColor;
+}
+.background span:nth-child(18) {
+    color: #E45A84;
+    top: 62%;
+    left: 34%;
+    animation-duration: 13s;
+    animation-delay: -26s;
+    transform-origin: 4vw -1vh;
+    box-shadow: -40vmin 0 5.056910391298667vmin currentColor;
+}
+.background span:nth-child(19) {
+    color: #E45A84;
+    top: 21%;
+    left: 91%;
+    animation-duration: 25s;
+    animation-delay: -17s;
+    transform-origin: 8vw -6vh;
+    box-shadow: 40vmin 0 5.706207431175115vmin currentColor;
+}
